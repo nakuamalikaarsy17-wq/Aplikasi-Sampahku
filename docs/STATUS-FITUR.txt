@@ -1,0 +1,28 @@
+STATUS FITUR SAMPAHKU
+
+SUDAH ADA:
+- Login/logout PHP dengan session, CSRF, password_hash/password_verify, dan RBAC
+- Pendaftaran pengguna masyarakat; role admin tidak dapat dipilih dari form
+- Dashboard masyarakat dan panel admin responsif dengan statistik, setoran, penarikan,
+  dan daftar pengguna; halaman serta endpoint admin dilindungi pemeriksaan role server
+- Persetujuan setoran mengkreditkan saldo melalui ledger dan penolakan setoran dicatat
+- Pengajuan serta verifikasi status penarikan saldo melalui PHP/MySQL
+- Chat langsung masyarakat-admin tersimpan di chat_messages dengan polling dan inbox admin
+- Dashboard, jual sampah, permintaan jemput, harga, dan profil versi demo
+- Scan/foto dengan prediksi kategori simulasi
+- Flutter masyarakat dapat membuat setoran antar/jemput, menghitung estimasi dari tarif
+  database, menyimpan lokasi/jadwal, dan melihat status/riwayat setoran
+- Admin Flutter dapat mengelola titik antar, membuka peta, memproses penjemputan,
+  mengonfirmasi kedatangan, dan mengkredit saldo berdasarkan berat akhir terverifikasi
+- Google Maps dibuka melalui URL eksternal; tidak ada peta tertanam atau API key
+
+MASIH SIMULASI FRONTEND:
+- Penyimpanan backend untuk alur setor pada index.php (Flutter sudah memakai API)
+- Klasifikasi sampah dengan model AI nyata
+- Pembayaran otomatis ke bank/e-wallet
+- Chat real-time dan push notification
+
+Skema MySQL ada di database/sampahku_schema.sql. Backend autentikasi/penarikan tersedia
+di login.php, admin_dashboard.php, dan direktori api/. Database lama memerlukan
+database/migrations/20261122_waste_collection_workflow.sql agar endpoint pengumpulan
+bisa digunakan. index.php tetap merupakan prototipe frontend untuk alur setor.
